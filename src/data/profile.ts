@@ -16,5 +16,4 @@ export const links: LinkItem[] = [
   { id: "bookregil", title: "책숲 둘레길 (3D 책 메타버스)", url: "https://bookregil.pages.dev/", emoji: "🌳" },
   { id: "instagram", title: "인스타그램", url: "https://www.instagram.com/happy.moment110/", emoji: "📸" },
   { id: "company-deck", title: "HTML회사소개서 sample", url: "/grovera_deck_share.html", emoji: "🏢" },
-  { id: "email", title: "이메일", url: "mailto:yskim3416@gmail.com", emoji: "✉️" },
 ];
